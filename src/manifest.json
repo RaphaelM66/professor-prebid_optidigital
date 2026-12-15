@@ -1,35 +1,55 @@
 {
   "action": {
     "default_popup": "popup.html",
-    "default_icon": "assets/img/icon-34.png"
+    "default_icon": "assets/img/optidigital-34.png"
   },
   "background": {
     "service_worker": "background.bundle.js"
   },
   "content_scripts": [
     {
-      "matches": ["http://*/*", "https://*/*"],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
       "all_frames": true,
       "match_about_blank": false,
       "run_at": "document_start",
-      "js": ["contentScript.bundle.js"]
+      "js": [
+        "contentScript.bundle.js"
+      ]
     }
   ],
   "devtools_page": "devtools.html",
-  "host_permissions": ["https://*/", "http://*/"],
+  "host_permissions": [
+    "https://*/",
+    "http://*/"
+  ],
   "incognito": "split",
   "icons": {
-    "128": "assets/img/icon-128.png"
+    "128": "assets/img/optidigital-128.png"
   },
   "manifest_version": 3,
-  "name": "Professor Prebid",
+  "name": "Optidigital Professor",
   "options_page": "options.html",
-  "permissions": ["alarms", "webNavigation", "storage", "unlimitedStorage", "tabs", "scripting"],
+  "permissions": [
+    "alarms",
+    "webNavigation",
+    "storage",
+    "unlimitedStorage",
+    "tabs",
+    "scripting"
+  ],
   "version": "{__APP_VERSION__}",
   "web_accessible_resources": [
     {
-      "resources": ["injected.bundle.js"],
-      "matches": ["http://*/*", "https://*/*"]
+      "resources": [
+        "injected.bundle.js"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
     }
   ]
 }

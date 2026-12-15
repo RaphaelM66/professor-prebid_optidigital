@@ -125,11 +125,11 @@ const options = {
                   version: process.env.npm_package_version || packageJson.version,
                   action: {
                     ...manifest.action,
-                    default_icon: 'assets/img/icon-34.png',
+                    default_icon: 'assets/img/optidigital-34.png',
                   },
                   icons: {
                     ...manifest.icons,
-                    128: 'assets/img/icon-128.png',
+                    128: 'assets/img/optidigital-128.png',
                   },
                 },
                 null,
@@ -139,14 +139,14 @@ const options = {
           },
         },
         {
-          from: 'src/assets/img/icon-128.png',
-          to: 'assets/img/icon-128.png',
+          from: 'src/assets/img/optidigital-128.png',
+          to: 'assets/img/optidigital-128.png',
           force: true,
           noErrorOnMissing: false,
         },
         {
-          from: 'src/assets/img/icon-34.png',
-          to: 'assets/img/icon-34.png',
+          from: 'src/assets/img/optidigital-34.png',
+          to: 'assets/img/optidigital-34.png',
           force: true,
           noErrorOnMissing: false,
         },

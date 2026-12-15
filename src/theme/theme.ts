@@ -2,11 +2,11 @@ import { createTheme } from '@mui/material/styles';
 
 const palette = {
   primary: {
-    main: '#438ED9',
+    main: '#14c89b',
 
-    light: '#ABDDF1',
+    light: '#007cac',
   },
-  secondary: { main: '#f99b0c' },
+  secondary: { main: '#ba0cf9' },
   info: { main: '#ecf3f5' },
 };
 
